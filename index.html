@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinanceApp – Painel Fintech</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<!-- Página feita como trabalho Fintech: uma tela só, HTML e CSS separados, sem JavaScript -->
+<body class="bg-slate-50 text-slate-900 font-inter">
+
+  <input type="checkbox" id="nav-toggle" class="nav-checkbox" />
+  <label for="nav-toggle" class="overlay"></label>
+
+  <header class="topbar">
+    <label for="nav-toggle" class="burger" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    <span class="brand">FinanceApp</span>
+    <div class="topbar-avatar">JD</div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="#2563eb"/>
+            <rect x="7" y="7" width="7" height="7" rx="1.5" fill="white"/>
+            <rect x="18" y="7" width="7" height="7" rx="1.5" fill="rgba(255,255,255,0.5)"/>
+            <rect x="7" y="18" width="7" height="7" rx="1.5" fill="rgba(255,255,255,0.5)"/>
+            <rect x="18" y="18" width="7" height="7" rx="1.5" fill="white"/>
+          </svg>
+        </div>
+        <span class="brand-name">FinanceApp</span>
+      </div>
+
+      <p class="nav-section-label">MENU</p>
+      <nav class="nav">
+        <a href="#" class="nav-link active">
+          <span class="ni">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+              <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+            </svg>
+          </span>
+          Dashboard
+        </a>
+        <a href="#" class="nav-link">
+          <span class="ni">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/>
+            </svg>
+          </span>
+          Add Expense
+        </a>
+        <a href="#" class="nav-link">
+          <span class="ni">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </span>
+          History
+        </a>
+        <a href="#" class="nav-link">
+          <span class="ni">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/>
+            </svg>
+          </span>
+          Categories
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-avatar">JD</div>
+        <div class="user-info">
+          <p class="user-name">João Doe</p>
+          <p class="user-email">joao@email.com</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="page-head">
+        <div>
+          <h1 class="page-title">Dashboard</h1>
+          <p class="page-sub">Bem-vindo de volta, João 👋</p>
+        </div>
+        <button class="btn-export">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="12" y1="18" x2="12" y2="12"/>
+            <polyline points="9 15 12 18 15 15"/>
+          </svg>
+          Exportar PDF
+        </button>
+      </div>
+
+      <div class="cards">
+        <div class="card card-balance">
+          <div class="card-head">
+            <div class="card-ico ico-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/>
+              </svg>
+            </div>
+            <span class="pill pill-up">▲ 12.5%</span>
+          </div>
+          <p class="card-lbl">Total Balance</p>
+          <p class="card-val c-dark">$45,280.50</p>
+          <div class="card-bar"><div class="bar-fill bar-blue" style="width:72%"></div></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div class="card-ico ico-green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                <polyline points="17 6 23 6 23 12"/>
+              </svg>
+            </div>
+            <span class="pill pill-up">▲ 8.2%</span>
+          </div>
+          <p class="card-lbl">Income</p>
+          <p class="card-val c-green">$12,450.00</p>
+          <div class="card-bar"><div class="bar-fill bar-green" style="width:58%"></div></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div class="card-ico ico-red">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/>
+                <polyline points="17 18 23 18 23 12"/>
+              </svg>
+            </div>
+            <span class="pill pill-down">▼ 3.1%</span>
+          </div>
+          <p class="card-lbl">Expenses</p>
+          <p class="card-val c-red">$8,320.75</p>
+          <div class="card-bar"><div class="bar-fill bar-red" style="width:40%"></div></div>
+        </div>
+      </div>
+
+      <div class="tx-card">
+        <div class="tx-head">
+          <div>
+            <h2 class="tx-title">Recent Transactions</h2>
+            <p class="tx-sub-head">Últimas 6 movimentações</p>
+          </div>
+          <a href="#" class="ver-todas">Ver todas →</a>
+        </div>
+
+        <div class="tx-list">
+          <div class="tx-row">
+            <div class="tx-left">
+              <span class="tx-icon ti-up">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </span>
+              <div>
+                <p class="tx-name">Salary Deposit</p>
+                <p class="tx-meta">Salary · Apr 28, 2026</p>
+              </div>
+            </div>
+            <div class="tx-right">
+              <span class="tx-amount c-green">+$5,200.00</span>
+              <span class="tx-tag tag-income">Receita</span>
+            </div>
+          </div>
+
+          <div class="tx-row">
+            <div class="tx-left">
+              <span class="tx-icon ti-down">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="7" y1="7" x2="17" y2="17"/><polyline points="17 7 17 17 7 17"/>
+                </svg>
+              </span>
+              <div>
+                <p class="tx-name">Grocery Shopping</p>
+                <p class="tx-meta">Food · Apr 27, 2026</p>
+              </div>
+            </div>
+            <div class="tx-right">
+              <span class="tx-amount c-red">$156.80</span>
+              <span class="tx-tag tag-expense">Despesa</span>
+            </div>
+          </div>
+
+          <div class="tx-row">
+            <div class="tx-left">
+              <span class="tx-icon ti-down">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="7" y1="7" x2="17" y2="17"/><polyline points="17 7 17 17 7 17"/>
+                </svg>
+              </span>
+              <div>
+                <p class="tx-name">Electric Bill</p>
+                <p class="tx-meta">Utilities · Apr 26, 2026</p>
+              </div>
+            </div>
+            <div class="tx-right">
+              <span class="tx-amount c-red">$89.50</span>
+              <span class="tx-tag tag-expense">Despesa</span>
+            </div>
+          </div>
+
+          <div class="tx-row">
+            <div class="tx-left">
+              <span class="tx-icon ti-up">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </span>
+              <div>
+                <p class="tx-name">Freelance Project</p>
+                <p class="tx-meta">Freelance · Apr 25, 2026</p>
+              </div>
+            </div>
+            <div class="tx-right">
+              <span class="tx-amount c-green">+$1,200.00</span>
+              <span class="tx-tag tag-income">Receita</span>
+            </div>
+          </div>
+
+          <div class="tx-row">
+            <div class="tx-left">
+              <span class="tx-icon ti-down">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="7" y1="7" x2="17" y2="17"/><polyline points="17 7 17 17 7 17"/>
+                </svg>
+              </span>
+              <div>
+                <p class="tx-name">Restaurant</p>
+                <p class="tx-meta">Food · Apr 24, 2026</p>
+              </div>
+            </div>
+            <div class="tx-right">
+              <span class="tx-amount c-red">$68.30</span>
+              <span class="tx-tag tag-expense">Despesa</span>
+            </div>
+          </div>
+
+          <div class="tx-row">
+            <div class="tx-left">
+              <span class="tx-icon ti-down">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="7" y1="7" x2="17" y2="17"/><polyline points="17 7 17 17 7 17"/>
+                </svg>
+              </span>
+              <div>
+                <p class="tx-name">Netflix Subscription</p>
+                <p class="tx-meta">Entertainment · Apr 23, 2026</p>
+              </div>
+            </div>
+            <div class="tx-right">
+              <span class="tx-amount c-red">$15.99</span>
+              <span class="tx-tag tag-expense">Despesa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
