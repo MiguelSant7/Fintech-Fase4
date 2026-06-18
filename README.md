@@ -32,15 +32,3 @@ Comandos úteis (no diretório do projeto):
 # 1) Instale a extensão "Live Server" no VS Code
 # 2) Clique com o botão direito em index.html → "Open with Live Server"
 ```
-
-## Contribuições
-
-Este é um projeto acadêmico; para contribuições, envie melhorias nos arquivos existentes ou descreva alterações desejadas em uma issue.
-
-## Observações acadêmicas
-
-Este material foi produzido por um estudante da FIAP (RM574186) como parte das atividades da Fase 4 do curso.
-
-## Licença
-
-Licença não definida — informe se deseja aplicar uma licença específica (ex.: MIT, GPL).
